@@ -1,0 +1,8 @@
+target/
+.idea/
+*.iml
+.DS_Store
+data/
+*.mv.db
+*.lock.db
+*.log
